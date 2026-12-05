@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8b4cc">
+  <title>Para Cami 💗</title>
+  <style>
+    :root{--pink:#f7a9c4;--deep:#a83e68;--soft:#fff0f5;--ink:#633348}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:linear-gradient(160deg,#fff8fb,#ffe4ee 55%,#fff7fa);overflow-x:hidden}
+    .hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:34px 18px;position:relative;isolation:isolate}
+    .hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);z-index:-1}
+    .hero:before{width:260px;height:260px;background:#ffd0e0;top:8%;left:-110px;opacity:.6}
+    .hero:after{width:300px;height:300px;background:#ffe0ec;bottom:2%;right:-140px;opacity:.8}
+    .hero-card{max-width:720px;width:100%;padding:clamp(28px,6vw,58px) 22px;background:#ffffffc9;border:1px solid #fff;border-radius:30px;box-shadow:0 18px 60px #bd6b8b24;backdrop-filter:blur(8px)}
+    .eyebrow{letter-spacing:.18em;text-transform:uppercase;font:600 11px Arial,sans-serif;color:#b75b7e}
+    h1{font-size:clamp(44px,10vw,82px);line-height:1.02;margin:16px 0;color:#b94f78;font-weight:normal}
+    h2{font-size:clamp(27px,6vw,42px);font-weight:normal;color:#ad4b73;margin:0 0 16px}
+    p{font:16px/1.8 Arial,sans-serif}
+    .lead{max-width:520px;margin:0 auto 26px;font-size:17px}
+    button,.button{border:0;border-radius:999px;padding:14px 22px;background:#c75d86;color:white;font:600 14px Arial,sans-serif;cursor:pointer;box-shadow:0 8px 20px #c75d8640;transition:.2s;text-decoration:none;display:inline-block}
+    button:hover,.button:hover{transform:translateY(-2px);background:#ad456f}
+    .ghost{background:#fff;color:#ad456f;border:1px solid #efb4ca;box-shadow:none}
+    .tiny{font:12px Arial,sans-serif;color:#986579;margin-top:18px}
+    section{padding:76px 18px;max-width:980px;margin:auto}
+    .center{text-align:center}
+    .section-intro{max-width:620px;margin:0 auto 30px}
+    .letter{background:#fffdfd;border:1px solid #f8d3e0;border-radius:24px;padding:clamp(24px,5vw,44px);box-shadow:0 14px 40px #a94c7020;position:relative}
+    .letter p{font-size:16px}
+    .letter .sign{font-family:Georgia,serif;font-style:italic;color:#b34e77;font-size:22px;text-align:right;margin-top:28px}
+    .memory-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .photo{min-height:210px;border:2px dashed #e8a8bf;border-radius:20px;background:#fff8fb;display:grid;place-items:center;overflow:hidden;position:relative;text-align:center;padding:14px}
+    .photo img{width:100%;height:100%;min-height:210px;object-fit:cover;position:absolute;inset:0;display:none}
+    .photo span{font:14px/1.5 Arial,sans-serif;color:#a35c78;z-index:1}
+    .photo input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;z-index:2}
+    .photo small{display:block;font-size:11px;margin-top:8px}
+    .note{font:12px/1.6 Arial,sans-serif;color:#8c6071;background:#fff;border-radius:14px;padding:14px;margin-top:14px}
+    .surprise{background:linear-gradient(145deg,#f9c4d7,#fce6ee);border-radius:28px;padding:34px 22px;text-align:center}
+    .hidden-message{display:none;margin:24px auto 0;max-width:620px;background:#fff9fc;border-radius:18px;padding:22px;font:16px/1.8 Arial,sans-serif}
+    footer{text-align:center;padding:32px 16px 48px;color:#a66a82;font:12px Arial,sans-serif}
+    .heart{position:fixed;bottom:-30px;pointer-events:none;z-index:5;animation:floatUp linear forwards;opacity:.75}
+    @keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+    @media(max-width:650px){.memory-grid{grid-template-columns:1fr}.photo{min-height:230px}.photo img{min-height:230px}section{padding:58px 18px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div class="hero-card">
+        <div class="eyebrow">Una pequeña sorpresa hecha para ti</div>
+        <h1>Para Cami <span aria-hidden="true">💗</span></h1>
+        <p class="lead">No hice esta página para decir que todo ha sido perfecto. La hice porque lo que vivimos significa mucho para mí y todavía guardo esperanza.</p>
+        <button onclick="document.querySelector('#carta').scrollIntoView({behavior:'smooth'})">Abrir mi carta 💌</button>
+        <div class="tiny">Desliza cuando quieras · Cada detalle está hecho con cariño</div>
+      </div>
+    </header>
+
+    <section id="carta">
+      <div class="center section-intro">
+        <div class="eyebrow">Unas palabras sinceras</div>
+        <h2>Quiero que sepas algo</h2>
+      </div>
+      <article class="letter">
+        <p>Cami, sé que hemos pasado por momentos difíciles y que quizá ahora dudas de que nuestra relación pueda funcionar. No quiero ignorar lo que sientes ni pedirte que olvides lo que nos hizo daño.</p>
+        <p>Quiero reconocer mis errores, escucharte de verdad y demostrar con hechos que puedo hacer las cosas mejor. Sé que una relación no cambia de un día para otro, pero creo que podemos aprender, recuperar la confianza y volver a construir algo bonito si los dos lo queremos.</p>
+        <p>No espero que estas palabras solucionen todo. Solo quería recordarte que lo nuestro ha sido importante para mí y que todavía tengo cariño, ilusión y ganas de hacer las cosas bien.</p>
+        <p>Gracias por los momentos bonitos, por las risas y por todo lo que compartimos. Pase lo que pase, mereces que te escuchen y que respeten lo que sientes.</p>
+        <div class="sign">Con cariño, para ti. ❤️</div>
+      </article>
+    </section>
+
+    <section>
+      <div class="center section-intro">
+        <div class="eyebrow">Nuestros momentos</div>
+        <h2>Recuerdos que guardo 💕</h2>
+        <p>Agrega aquí fotos especiales de ustedes. Toca cada cuadro para elegir una imagen.</p>
+      </div>
+      <div class="memory-grid">
+        <label class="photo"><img alt="Recuerdo 1"><span>📷 Nuestro recuerdo favorito<small>Toca para agregar una foto</small></span><input type="file" accept="image/*" aria-label="Agregar primera foto"></label>
+        <label class="photo"><img alt="Recuerdo 2"><span>🌷 Un momento especial<small>Toca para agregar una foto</small></span><input type="file" accept="image/*" aria-label="Agregar segunda foto"></label>
+        <label class="photo"><img alt="Recuerdo 3"><span>✨ Una sonrisa para recordar<small>Toca para agregar una foto</small></span><input type="file" accept="image/*" aria-label="Agregar tercera foto"></label>
+      </div>
+      <div class="note"><strong>Importante:</strong> las fotos elegidas desde este botón se muestran solo en el dispositivo donde se seleccionan. Para que Cami también las vea al abrir el enlace, tendrás que subir las imágenes a la misma carpeta del sitio y seguir las instrucciones de publicación de abajo.</div>
+    </section>
+
+    <section>
+      <div class="surprise">
+        <div class="eyebrow">Una última cosita</div>
+        <h2>¿Me dejas decirte algo más?</h2>
+        <p>No tienes que responder ahora. Solo quería compartirte esto con calma.</p>
+        <button id="reveal">Descubrir mensaje 💌</button>
+        <div class="hidden-message" id="message">
+          <strong>Quiero que volvamos a intentarlo ❤️</strong><br><br>
+          Si tú también lo deseas, me gustaría que conversemos, nos escuchemos y veamos si podemos empezar de nuevo, sin presiones y con cambios reales. No quiero convencerte a la fuerza; quiero que cualquier decisión nazca de lo que ambos sentimos.
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>Hecho con cariño · Para Cami 💗</footer>
+
+  <script>
+    // Vista previa de las fotos seleccionadas en este dispositivo.
+    document.querySelectorAll('.photo input').forEach(input => {
+      input.addEventListener('change', () => {
+        const file = input.files && input.files[0];
+        if (!file) return;
+        const img = input.parentElement.querySelector('img');
+        img.src = URL.createObjectURL(file);
+        img.style.display = 'block';
+        input.parentElement.querySelector('span').style.display = 'none';
+      });
+    });
+
+    // Mostrar el mensaje final.
+    document.getElementById('reveal').addEventListener('click', () => {
+      const message = document.getElementById('message');
+      message.style.display = 'block';
+      document.getElementById('reveal').textContent = 'Un mensaje para ti ❤️';
+    });
+
+    // Corazones suaves flotando en el fondo.
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduced) {
+      setInterval(() => {
+        const heart = document.createElement('span');
+        heart.className = 'heart';
+        heart.textContent = ['♡','💗','💕'][Math.floor(Math.random()*3)];
+        heart.style.left = Math.random()*100 + 'vw';
+        heart.style.fontSize = (14 + Math.random()*18) + 'px';
+        heart.style.animationDuration = (7 + Math.random()*6) + 's';
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 14000);
+      }, 1100);
+    }
+  </script>
+</body>
+</html>
